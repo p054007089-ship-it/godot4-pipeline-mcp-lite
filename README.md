@@ -22,7 +22,7 @@ When using AI coding assistants (**Claude Code, Cursor, Codex, Antigravity, Wind
 3. **Repetitive manual `.tres` boilerplate** for 9-slice `StyleBoxTexture`, horizontal `SpriteFrames`, and 5-channel `StandardMaterial3D` packs.
 4. **Clicking or clipping `.wav` loops** that only show up after importing audio into a build.
 
-This repository open-sources the **free MIT diagnostic Lite CLI (`godotpipe_lite.py`)** using **100% Python 3.9+ standard library** (zero `pip install`).
+This repository open-sources the **free MIT diagnostic Lite CLI (`godotpipe_lite.py`)** plus a minimal **2-tool read-only `stdio` MCP server (`godotpipe_lite_server.py`)** using **100% Python 3.9+ standard library** (zero `pip install`).
 
 ## What Is Included in This Free MIT Repo
 
@@ -56,10 +56,11 @@ If you want your AI coding agent (**Claude Code, Cursor, Codex, Antigravity, Win
 
 | Capability | This Free Lite Repo (MIT) | [GodotPipe MCP Pro ($6.99 w/ `LAUNCH` · Reg. $9.99)](https://hocheung5.gumroad.com/l/godotpipe-mcp-godot4-pipeline/LAUNCH) |
 | :--- | :---: | :---: |
-| `scan` / `godot_project_overview` | Included | Included (CLI + MCP) |
-| `lint-tres` / `godot_lint_tres_uids` | Included | Included (CLI + MCP) |
-| `lint-shaders` / `godot_lint_gdshader` | Included | Included (CLI + MCP) |
-| **Local JSON-RPC 2.0 `stdio` MCP Server (`godotpipe_mcp_server.py`)** | — | **Included** (Zero pip deps + 5 IDE config templates) |
+| `godot_project_overview` (CLI + MCP) | Included (CLI + MCP) | Included (CLI + MCP) |
+| `godot_lint_tres_uids` (CLI + MCP) | Included (CLI + MCP) | Included (CLI + MCP) |
+| `lint-shaders` / `godot_lint_gdshader` | CLI only | Included (CLI + MCP) |
+| **Minimal `stdio` MCP Server (`godotpipe_lite_server.py`, 2 read-only tools)** | **Included** | — |
+| **Full JSON-RPC 2.0 `stdio` MCP Server (`godotpipe_mcp_server.py`, 8 tools)** | — | **Included** (Zero pip deps + 5 IDE config templates) |
 | **`godot_generate_9slice_tres`** (`StyleBoxTexture` generator, 0 fake UIDs) | — | **Included** |
 | **`godot_generate_spriteframes_tres`** (Horizontal strip → `SpriteFrames`) | — | **Included** |
 | **`godot_generate_pbr_material_tres`** (`StandardMaterial3D` 5-map builder) | — | **Included** |
@@ -67,7 +68,22 @@ If you want your AI coding agent (**Claude Code, Cursor, Codex, Antigravity, Win
 | **`godot_search_scene_nodes`** (`.tscn` node, script & signal search) | — | **Included** |
 | Full `--json` CI CLI + Automated `unittest` E2E Suite + Offline Pro HTML | — | **Included** |
 
-### Example MCP Client Config (Pro `godotpipe_mcp_server.py`)
+### Example MCP Client Config (Free Lite 2-Tool `godotpipe_lite_server.py`)
+
+Logs go strictly to `stderr`; `stdout` carries JSON-RPC 2.0 only. Use this snippet in Claude Code (`.mcp.json`) or Cursor (`.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "godotpipe-lite": {
+      "command": "python3",
+      "args": ["/absolute/path/to/godot4-pipeline-mcp-lite/godotpipe_lite_server.py"]
+    }
+  }
+}
+```
+
+### Example MCP Client Config (Pro 8-Tool `godotpipe_mcp_server.py`)
 
 ```json
 {
