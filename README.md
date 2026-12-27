@@ -12,12 +12,6 @@
   <a href="https://hocheung5.gumroad.com/l/godotpipe-mcp-godot4-pipeline/LAUNCH" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + CLI ($6.99 w/ Code LAUNCH, Reg. $9.99)</a>
 </p>
 
-<p align="center">
-  <a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">
-    <img src="https://img.itch.zone/aW1nLzM0OTM2MDYzLmdpZg==/original/PDIlT8.gif" alt="GodotPipe MCP Live Diagnostic Preview" width="630" />
-  </a>
-</p>
-
 ---
 
 ## Why This Exists
@@ -92,3 +86,7 @@ If you want your AI coding agent (**Claude Code, Cursor, Codex, Antigravity, Win
 - The Lite CLI and Pro MCP server are validated by automated `python3 -m unittest` E2E suites (verifying JSON-RPC 2.0 `initialize` → `tools/list` → all 8 `tools/call` on synthetic Godot 4 project fixtures).
 - Generated `.tres` files follow Godot 4.x `format=3` text specifications with zero hardcoded fake `uid://` strings; this tool operates directly on project files and does not require a running Godot Editor GUI binary.
 - AI coding and documentation assistants were used during authoring. Released under the **MIT License**.
+
+## Related Free Daily Resource
+
+- **AI Builder & MCP Signal Daily (Free Top-5 Archive)**: Ad-free primary-source links verified `HTTP 200` (zero social-platform scraping, zero copied articles) — [read on GitHub](https://github.com/p054007089-ship-it/daily-ai-signal-digest) or [subscribe to the full 4-track briefing on Gumroad ($2.88/mo or $25/yr · Pro $9.99/mo or $89/yr)](https://hocheung5.gumroad.com/l/ai-builder-signal-daily).
