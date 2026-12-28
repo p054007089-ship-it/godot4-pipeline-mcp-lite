@@ -9,7 +9,7 @@
 <p align="center">
   <strong><a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">▶ Launch Free Browser .gdshader / .tres Inspector on itch.io (Zero Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/godotpipe-mcp-godot4-pipeline/LAUNCH" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + CLI ($6.99 w/ Code LAUNCH, Reg. $9.99)</a>
+  <a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + CLI ($6.99 w/ Code LAUNCH, Reg. $9.99)</a>
 </p>
 
 ---
@@ -54,7 +54,7 @@ Want to test a single `.gdshader` or `.tres` snippet without cloning? Run the ze
 
 If you want your AI coding agent (**Claude Code, Cursor, Codex, Antigravity, Windsurf**) to invoke linting, `.tres` generation, WAV loop auditing, and `.tscn` scene search directly over **JSON-RPC 2.0 `stdio` MCP**:
 
-| Capability | This Free Lite Repo (MIT) | [GodotPipe MCP Pro ($6.99 w/ `LAUNCH` · Reg. $9.99)](https://hocheung5.gumroad.com/l/godotpipe-mcp-godot4-pipeline/LAUNCH) |
+| Capability | This Free Lite Repo (MIT) | [GodotPipe MCP Pro ($6.99 on itch.io)](https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline) |
 | :--- | :---: | :---: |
 | `godot_project_overview` (CLI + MCP) | Included (CLI + MCP) | Included (CLI + MCP) |
 | `godot_lint_tres_uids` (CLI + MCP) | Included (CLI + MCP) | Included (CLI + MCP) |
