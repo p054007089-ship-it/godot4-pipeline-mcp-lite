@@ -106,3 +106,9 @@ Logs go strictly to `stderr`; `stdout` carries JSON-RPC 2.0 only. Use this snipp
 ## Related Free Daily Resource
 
 - **AI Builder & MCP Signal Daily (Free Top-5 Archive)**: Ad-free primary-source links verified `HTTP 200` (zero social-platform scraping, zero copied articles) — [read on GitHub](https://github.com/p054007089-ship-it/daily-ai-signal-digest) or [subscribe to the full 4-track briefing on Gumroad ($2.88/mo or $25/yr · Pro $9.99/mo or $89/yr)](https://hocheung5.gumroad.com/l/ai-builder-signal-daily).
+
+## Glama MCP Server Listing
+
+[![godot4-pipeline-mcp-lite MCP server](https://glama.ai/mcp/servers/p054007089-ship-it/godot4-pipeline-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/p054007089-ship-it/godot4-pipeline-mcp-lite)
+
+Browse tools, check the quality score, or test this server online via [MCP Inspector](https://glama.ai/mcp/inspector) on its [Glama listing](https://glama.ai/mcp/servers/p054007089-ship-it/godot4-pipeline-mcp-lite).
