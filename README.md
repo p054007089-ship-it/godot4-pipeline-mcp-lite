@@ -54,7 +54,7 @@ Want to test a single `.gdshader` or `.tres` snippet without cloning? Run the ze
 
 If you want your AI coding agent (**Claude Code, Cursor, Codex, Antigravity, Windsurf**) to invoke linting, `.tres` generation, WAV loop auditing, and `.tscn` scene search directly over **JSON-RPC 2.0 `stdio` MCP**:
 
-| Capability | This Free Lite Repo (MIT) | [GodotPipe MCP Pro ($6.99 on itch.io)](https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline) |
+| Capability | This Free Lite Repo (MIT) | [GodotPipe MCP Pro ($2.99 on itch.io)](https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline) |
 | :--- | :---: | :---: |
 | `godot_project_overview` (CLI + MCP) | Included (CLI + MCP) | Included (CLI + MCP) |
 | `godot_lint_tres_uids` (CLI + MCP) | Included (CLI + MCP) | Included (CLI + MCP) |
