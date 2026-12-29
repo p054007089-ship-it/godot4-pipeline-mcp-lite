@@ -9,7 +9,9 @@
 <p align="center">
   <strong><a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">▶ Launch Free Browser .gdshader / .tres Inspector on itch.io (Zero Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + CLI ($2.99 w/ Code LAUNCH, Reg. $9.99)</a>
+  <a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + CLI ($2.99)</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0" target="_blank" rel="noopener">6-Pack CC0 Bundle ($4.99 &middot; 58% Off)</a>
 </p>
 
 ---
@@ -23,6 +25,19 @@ When using AI coding assistants (**Claude Code, Cursor, Codex, Antigravity, Wind
 4. **Clicking or clipping `.wav` loops** that only show up after importing audio into a build.
 
 This repository open-sources the **free MIT diagnostic Lite CLI (`godotpipe_lite.py`)** plus a minimal **2-tool read-only `stdio` MCP server (`godotpipe_lite_server.py`)** using **100% Python 3.9+ standard library** (zero `pip install`).
+
+## Example Output (Synthetic Fixture, `<50 ms`)
+
+```text
+$ python3 godotpipe_lite.py lint-shaders ./my_godot4_game
+[ERROR] shaders/water.gdshader:4  Legacy Godot 3 `SCREEN_TEXTURE` (use `uniform sampler2D ... : hint_screen_texture`)
+[ERROR] shaders/hit.gdshader:9    Legacy Godot 3 `hint_color` (use `source_color`)
+$ python3 godotpipe_lite.py lint-tres ./my_godot4_game
+[WARN]  ui/panel.tres:1           Missing/malformed `uid://` (remove hardcoded fake UID so Godot assigns one)
+[ERROR] scenes/hero.tscn:12       Unresolved `res://sprites/hero_idle.png`
+```
+
+*(Example illustrates the exact rule classes covered; exact formatting depends on your project files.)*
 
 ## What Is Included in This Free MIT Repo
 
@@ -105,6 +120,7 @@ Logs go strictly to `stderr`; `stdout` carries JSON-RPC 2.0 only. Use this snipp
 
 ## Related Free Daily Resource
 
+- **PaperGrid27 Visual Studio (10 Free Offline PlayCanvas / WebGL2 / Blender Works)**: Browse live interactive demos — [papergrid27-visual-tasks gallery](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/).
 - **AI Builder & MCP Signal Daily (Free Top-5 Archive)**: Ad-free primary-source links verified `HTTP 200` (zero social-platform scraping, zero copied articles) — [read on GitHub](https://github.com/p054007089-ship-it/daily-ai-signal-digest) or [subscribe to the full 4-track briefing on Gumroad ($2.88/mo or $25/yr · Pro $9.99/mo or $89/yr)](https://hocheung5.gumroad.com/l/ai-builder-signal-daily).
 
 ## Glama MCP Server Listing
