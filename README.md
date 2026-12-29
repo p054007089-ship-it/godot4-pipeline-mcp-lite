@@ -9,7 +9,7 @@
 <p align="center">
   <strong><a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">▶ Launch Free Browser .gdshader / .tres Inspector on itch.io (Zero Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + CLI ($6.99 w/ Code LAUNCH, Reg. $9.99)</a>
+  <a href="https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline" target="_blank" rel="noopener">Full 8-Tool Local MCP Server + CLI ($2.99 w/ Code LAUNCH, Reg. $9.99)</a>
 </p>
 
 ---
